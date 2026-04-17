@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-vibes: "Great Vibes", cursive;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #020617;
+  overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  margin: 0;
+  padding: 0;
+}
